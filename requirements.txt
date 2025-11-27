@@ -1,1 +1,6 @@
 streamlit
+SpeechRecognition
+gTTS
+pydub
+audio-recorder-streamlit
+numpy
